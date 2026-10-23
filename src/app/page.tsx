@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Expect from "@/components/Expect";
 import Eligibility from "@/components/Eligibility";
+import Gallery from "@/components/Gallery";
 import Register from "@/components/Register";
 import Coaches from "@/components/Coaches";
 import Partners from "@/components/Partners";
@@ -20,6 +21,7 @@ export default function Home() {
         <About />
         <Expect />
         <Eligibility />
+        <Gallery />
         <Register />
         <Coaches />
         <Partners />

@@ -32,3 +32,6 @@ details[open] .plus { transform: rotate(45deg); }
   .build { opacity: 1; animation: none; }
   .caret { animation: none; }
 }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

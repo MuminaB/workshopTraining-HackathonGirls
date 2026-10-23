@@ -5,8 +5,7 @@ import HeroVisual from "./HeroVisual";
 export default function Hero() {
   const e = site.event;
   const facts = [
-    `${e.dates} (${e.datesNote})`,
-    `${e.venue}, ${e.venueNote}`,
+    `${e.dates}`,
     e.cost,
     e.audience,
     `${e.level}, ${e.levelNote}`,

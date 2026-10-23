@@ -3,6 +3,12 @@
 // Colours are in src/app/globals.css (see the @theme block).
 // ============================================================
 
+export type GalleryImage = {
+  src: string; // e.g. "/gallery/workshop-1.jpg"
+  alt: string; // describe what is in the photo
+  caption?: string; // optional short line under the photo
+};
+
 export type Partner = {
   name: string;
   logo: string; // e.g. "/partners/acme.png" (file placed in public/partners/)
@@ -20,13 +26,13 @@ export const site = {
     title: "AI for Web Development Workshop",
     headline: "Build for the Web, with AI.",
     dates: "28 November 2026",
-    datesNote: "proposed dates",
+    datesNote: "",
     venue: "The Gambia",
-    venueNote: "venue to be announced",
+    venueNote: "",
     cost: "Free participation",
     audience: "For girls and women",
     level: "Beginner-friendly",
-    levelNote: "subject to final confirmation",
+    levelNote: "",
   },
 
   links: {
@@ -42,6 +48,15 @@ export const site = {
     { label: "TikTok", url: "https://www.tiktok.com/@hackathongirls" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/hackathongirls-gambia-2448293ba" },
   ],
+
+  gallery: [
+    { src: "/gallery/image1.jpg", alt: "", caption: "" },
+    { src: "/gallery/image2.jpg", alt: "", caption: "" },
+    { src: "/gallery/image3.jpg", alt: "", caption: "" },
+    { src: "/gallery/image4.jpg", alt: "", caption: "" },
+    { src: "/gallery/image5.jpg", alt: "", caption: "" },
+    { src: "/gallery/image6.jpg", alt: "", caption: "" },
+  ] as GalleryImage[],
 
   // Add partners here when confirmed. While empty, the logo grid is hidden.
   partners: [] as Partner[],

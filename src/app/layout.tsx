@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
-// @ts-expect-error - Next.js resolves global CSS side-effect imports.
 import "./globals.css";
 import { site } from "@/config/site";
 

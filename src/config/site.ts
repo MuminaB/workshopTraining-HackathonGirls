@@ -16,6 +16,13 @@ export type Partner = {
   url?: string; // official website
 };
 
+export type Organiser = {
+  name: string;
+  role?: string; // optional, e.g. a title you've confirmed with them
+  photo?: string; // e.g. "/organisers/amie-jallow.jpg"; leave out to show initials
+  linkedin?: string; // full profile URL starting with https://
+};
+
 export const site = {
   name: "HackathonGirls",
   // Put your logo file in /public and set e.g. "/logo.png".  
@@ -43,7 +50,7 @@ export const site = {
   contact: { email: "hackathongirls@gmail.com" },
   
   socials: [
-    { label: "Facebook", url: "https://www.facebook.com/profile.php?id=100069356973684" },
+    { label: "Facebook", url: "https://www.facebook.com/hackathonGirlsBanjul" },
     { label: "Instagram", url: "https://www.instagram.com/hackathon_girls/" },
     { label: "TikTok", url: "https://www.tiktok.com/@hackathongirls" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/hackathongirls-gambia-2448293ba" },
@@ -62,6 +69,16 @@ export const site = {
   partners: [] as Partner[],
   // Example:
   // { name: "Example Org", logo: "/partners/example.png", description: "Short line.", url: "https://example.org" },
+
+    organisers: [
+      { name: "Juma Baldeh", role: "Founder", photo: "/organisers/Juma.jpeg", linkedin: ""},
+      { name: "Nyimansata Fofana", role: "President", photo: "/organisers/Nyima.jpeg", linkedin: ""},
+      { name: "Muminatou Barrow", role: "Strategy & Innovation Lead", photo: "/organisers/Mumi.png", linkedin: ""},
+      { name: "Hawa Cham", role: "Technical Lead", photo: "/organisers/HawaCham.jpeg", linkedin: ""},
+      { name: "Isatou Diop", role: "IPRO", photo: "/organisers/IsatouDiop.jpg", linkedin: ""},
+      { name: "Sarah Murewa", role: "Assistant IPRO", photo: "/organisers/Sarah.jpeg", linkedin: ""},
+    // { name: "Full Name", role: "Optional role", photo: "/organisers/full-name.jpg", linkedin: "https://www.linkedin.com/in/their-profile" },
+  ] as Organiser[],
 
   // PROVISIONAL wording, replace with the official text when available.
   aboutOrg:

@@ -7,6 +7,7 @@ import Gallery from "@/components/Gallery";
 import Register from "@/components/Register";
 import Coaches from "@/components/Coaches";
 import Partners from "@/components/Partners";
+import Organisers from "@/components/Organisers";
 import AboutOrg from "@/components/AboutOrg";
 import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
@@ -25,6 +26,7 @@ export default function Home() {
         <Register />
         <Coaches />
         <Partners />
+        <Organisers />
         <AboutOrg />
         <Faq />
         <Contact />

@@ -10,8 +10,8 @@
   --color-paper: #f7f8fc;
 }
 @theme inline {
-  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
-  --font-sans: var(--font-dm), ui-sans-serif, system-ui, sans-serif;
+  --font-display: Arial, Helvetica, system-ui, sans-serif;
+  --font-sans: Arial, Helvetica, system-ui, sans-serif;
 }
 
 html { scroll-behavior: smooth; }

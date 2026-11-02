@@ -28,6 +28,9 @@ export const site = {
   // Put your logo file in /public and set e.g. "/logo.png".  
   logoSrc: "/logo.png",
 
+    // Optional photo behind the top section. Put the file in /public. Leave "" for a plain navy background.
+  heroImage: "/hero.jpg",
+
   event: {
     presenter: "HackathonGirls presents",
     title: "AI for Web Development Workshop",

@@ -69,11 +69,14 @@ export const site = {
   ] as GalleryImage[],
 
   // Add partners here when confirmed. While empty, the logo grid is hidden.
-  partners: [] as Partner[],
+  partners: [
+    { name: "Africell Impact Foundation", logo: "/partners/ImpactFoundation.png"},
+  ] as Partner[],
   // Example:
   // { name: "Example Org", logo: "/partners/example.png", description: "Short line.", url: "https://example.org" },
+    
 
-    organisers: [
+  organisers: [
       { name: "Juma Baldeh", role: "Founder", photo: "/organisers/Juma.jpeg", linkedin: ""},
       { name: "Nyimansata Fofana", role: "President", photo: "/organisers/Nyima.jpeg", linkedin: ""},
       { name: "Muminatou Barrow", role: "Strategy & Innovation Lead", photo: "/organisers/Mumi.png", linkedin: ""},
@@ -89,12 +92,12 @@ export const site = {
 
   faq: [
     { q: "What is AI for Web Development?", a: "It means using AI tools to help plan, design and write the pages of a website. In this workshop you will try it hands-on and learn to check what the AI produces." },
-    { q: "Who can apply?", a: "The workshop is for girls and women. It is beginner friendly." },
+    { q: "Who can apply?", a: "The workshop is for girls and women 18 and above. It is beginner friendly." },
     { q: "Is the workshop free?", a: "Yes, participation is free." },
-    { q:"Will there be food?", a: "Yes, food will be provided"},
+    { q:"Will there be food?", a: "Yes, food and water will be provided"},
     { q: "Do I need previous coding experience?", a: "The workshop will be beginner-friendly. You do not need heavy coding experience to attend." },
     { q: "When will the workshop take place?", a: "The proposed date is Saturday 28 November 2026." },
-    { q: "Where will the workshop be held?", a: "The exact venue will be announced to all participants before the due date." },
+    { q: "Where will the workshop be held?", a: "The workshop will be held at the Africell Impact Foundation, Fajara." },
     { q: "Will I need a laptop?", a: "Yes, it is mandatory for all participants to bring along a laptop." },
     { q: "How do I apply to be a coach?", a: "Use the Apply to Be a Coach button on this page to open the coach application form." },
   ],

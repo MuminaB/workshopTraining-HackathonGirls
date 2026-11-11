@@ -20,7 +20,7 @@ export type Organiser = {
   name: string;
   role?: string; // optional, e.g. a title you've confirmed with them
   photo?: string; // e.g. "/organisers/amie-jallow.jpg"; leave out to show initials
-  linkedin?: string; // full profile URL starting with https://
+  link?: string; // full profile URL starting with https://
 };
 
 export const site = {
@@ -77,12 +77,12 @@ export const site = {
     
 
   organisers: [
-      { name: "Juma Baldeh", role: "Founder", photo: "/organisers/Juma.jpeg", linkedin: ""},
-      { name: "Nyimansata Fofana", role: "President", photo: "/organisers/Nyima.jpeg", linkedin: ""},
-      { name: "Muminatou Barrow", role: "Strategy & Innovation Lead", photo: "/organisers/Mumi.png", linkedin: ""},
-      { name: "Hawa Cham", role: "Technical Lead", photo: "/organisers/HawaCham.jpeg", linkedin: ""},
-      { name: "Isatou Diop", role: "IPRO", photo: "/organisers/IsatouDiop.jpg", linkedin: ""},
-      { name: "Sarah Murewa", role: "Assistant IPRO", photo: "/organisers/Sarah.jpeg", linkedin: ""},
+      { name: "Juma Baldeh", role: "Founder", photo: "/organisers/Juma.jpeg", link: "https://angeljum.github.io/juma/"},
+      { name: "Nyimansata Fofana", role: "President", photo: "/organisers/Nyima.jpeg", link: ""},
+      { name: "Muminatou Barrow", role: "Strategy & Innovation Lead", photo: "/organisers/Mumi.png", link: "https://www.linkedin.com/in/muminatoubarrow1/"},
+      { name: "Hawa Cham", role: "Technical Lead", photo: "/organisers/HawaCham.jpeg", link: "https://www.linkedin.com/in/hawa-cham-a53419265/"},
+      { name: "Isatou Diop", role: "IPRO", photo: "/organisers/IsatouDiop.jpg", link: ""},
+      { name: "Sarah Murewa", role: "Assistant IPRO", photo: "/organisers/Sarah.jpeg", link: ""},
     // { name: "Full Name", role: "Optional role", photo: "/organisers/full-name.jpg", linkedin: "https://www.linkedin.com/in/their-profile" },
   ] as Organiser[],
 

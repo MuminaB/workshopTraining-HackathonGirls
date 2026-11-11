@@ -78,7 +78,7 @@ export const site = {
 
   organisers: [
       { name: "Juma Baldeh", role: "Founder", photo: "/organisers/Juma.jpeg", link: "https://angeljum.github.io/juma/"},
-      { name: "Nyimansata Fofana", role: "President", photo: "/organisers/Nyima.jpeg", link: ""},
+      { name: "Nyimansata Fofana", role: "President", photo: "/organisers/Nyima.jpeg", link: "https://www.linkedin.com/in/nyima459/"},
       { name: "Muminatou Barrow", role: "Strategy & Innovation Lead", photo: "/organisers/Mumi.png", link: "https://www.linkedin.com/in/muminatoubarrow1/"},
       { name: "Hawa Cham", role: "Technical Lead", photo: "/organisers/HawaCham.jpeg", link: "https://www.linkedin.com/in/hawa-cham-a53419265/"},
       { name: "Isatou Diop", role: "IPRO", photo: "/organisers/IsatouDiop.jpg", link: ""},

@@ -22,6 +22,7 @@ export type Organiser = {
   photo?: string; // e.g. "/organisers/amie-jallow.jpg"; leave out to show initials
   link?: string; // full profile URL starting with https://
 };
+export type Coach = Organiser; // same fields: name, role, photo, link
 
 export const site = {
   name: "HackathonGirls",
@@ -71,6 +72,8 @@ export const site = {
   // Add partners here when confirmed. While empty, the logo grid is hidden.
   partners: [
     { name: "Africell Impact Foundation", logo: "/partners/ImpactFoundation.png"},
+    //{ name: "Forté Innovations Ltd.", logo: "/partners/forte.png", url: "https://forte-innovations.com/"},
+    { name: "UTG ITCA", logo: "/partners/ITCA.jpeg"},
   ] as Partner[],
   // Example:
   // { name: "Example Org", logo: "/partners/example.png", description: "Short line.", url: "https://example.org" },
@@ -85,6 +88,21 @@ export const site = {
       { name: "Sarah Murewa", role: "Assistant IPRO", photo: "/organisers/Sarah.jpeg", link: ""},
     // { name: "Full Name", role: "Optional role", photo: "/organisers/full-name.jpg", linkedin: "https://www.linkedin.com/in/their-profile" },
   ] as Organiser[],
+
+    coaches: [
+    // { name: "Full Name", photo: "/coaches/full-name.jpg", link: "https://www.linkedin.com/in/their-profile" },
+      { name: "Hawa Cham", photo: "/coaches/HawaCham.jpeg", link: "https://www.linkedin.com/in/hawa-cham-a53419265/" },
+      { name: "Muminatou Barrow", photo: "/coaches/Mumi.png", link: "https://www.linkedin.com/in/muminatoubarrow1/" },
+      { name: "Ass Gaye", photo: "/coaches/AssGaye.jpg", link: "https://my-porfolio-01-three.vercel.app/" },
+      { name: "Alassan Saine", photo: "/coaches/AlassanSaine.jpg", link: "" },
+      { name: "Fatou Samba", photo: "/coaches/FatouSamba.jpeg", link: "" },
+      { name: "Algasim Jallow", photo: "/coaches/AlgasimJallow.png", link: "" },
+      { name: "Oumie Bojang", photo: "/coaches/OumieBojang.jpeg", link: "https://github.com/Bojangwo/FarmConnect-Frontend" },
+      { name: "Mamadou Bah", photo: "/coaches/MamadouBah.png", link: "" },
+      { name: "Amie Sohna", photo: "", link: "http://github.com/sohnaamie" },
+      { name: "Sulayman Colley", photo: "", link: "" },
+      { name: "Kumba Khan", photo: "", link: "" },
+  ] as Coach[],
 
   // PROVISIONAL wording, replace with the official text when available.
   aboutOrg:

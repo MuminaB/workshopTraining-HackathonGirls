@@ -72,7 +72,7 @@ export const site = {
   // Add partners here when confirmed. While empty, the logo grid is hidden.
   partners: [
     { name: "Africell Impact Foundation", logo: "/partners/ImpactFoundation.png"},
-    //{ name: "Forté Innovations Ltd.", logo: "/partners/forte.png", url: "https://forte-innovations.com/"},
+    { name: "Forté Innovations Ltd.", logo: "/partners/forte.png", url: "https://forte-innovations.com/"},
     { name: "UTG ITCA", logo: "/partners/ITCA.jpeg"},
   ] as Partner[],
   // Example:
@@ -101,7 +101,7 @@ export const site = {
       { name: "Mamadou Bah", photo: "/coaches/MamadouBah.png", link: "" },
       { name: "Amie Sohna", photo: "", link: "http://github.com/sohnaamie" },
       { name: "Sulayman Colley", photo: "", link: "" },
-      { name: "Kumba Khan", photo: "", link: "" },
+      { name: "Kumba Khan", photo: "/coaches/KumbaKhan.jpeg", link: "" },
   ] as Coach[],
 
   // PROVISIONAL wording, replace with the official text when available.

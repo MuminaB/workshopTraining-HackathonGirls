@@ -99,8 +99,8 @@ export const site = {
       { name: "Algasim Jallow", photo: "/coaches/AlgasimJallow.png", link: "" },
       { name: "Oumie Bojang", photo: "/coaches/OumieBojang.jpeg", link: "https://github.com/Bojangwo/FarmConnect-Frontend" },
       { name: "Mamadou Bah", photo: "/coaches/MamadouBah.png", link: "" },
-      { name: "Amie Sohna", photo: "", link: "http://github.com/sohnaamie" },
-      { name: "Sulayman Colley", photo: "", link: "" },
+      { name: "Amie Sohna", photo: "/coaches/AmieSohna.jpeg", link: "http://github.com/sohnaamie" },
+      { name: "Sulayman Colley", photo: "/coaches/SulaymanColley.png", link: "https://www.linkedin.com/in/sulayman-colley-88a6b4350?utm_source=share_via&utm_content=profile&utm_medium=member_ios" },
       { name: "Kumba Khan", photo: "/coaches/KumbaKhan.jpeg", link: "" },
   ] as Coach[],
 
